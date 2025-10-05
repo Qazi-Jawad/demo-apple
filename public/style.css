@@ -1,0 +1,638 @@
+*{
+    text-decoration: none;
+    /* margin: auto; */
+    
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    
+}
+
+body, html{
+    margin: 0px;
+    padding: 0px;
+    /* box-sizing: border-box; */
+    /* scroll-behavior: smooth;
+ */
+}
+
+/* main page */
+
+.navbar{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(30, 30, 30, 0.877);
+    backdrop-filter: blur(10px);
+    /* padding: 1px 2px; */
+    text-align: center;
+    position: fixed;
+    top: 0px;
+    width: 100%;
+    z-index: 1000px;
+    box-shadow: 0px 1px 3px;
+    height: 50px;
+    margin: 0px;
+    padding: 0px 5px;
+
+
+
+}
+
+.logo {
+    font-size: 20px;
+
+    color: white ;
+    width: auto;
+}
+
+.links ul{
+    list-style: none;
+    gap: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+
+}
+
+.links li a{
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 300;
+    color: white;
+    /* background: fixed; */
+    transition: 0.3s;
+     font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+.links li a:hover{
+    color: azure;
+}
+
+.section1{
+    height: 80vh;
+    background-color: black;
+    text-align: center;
+    margin: 0px;
+    padding: 100px ;
+    margin-bottom: 15px;
+    color: white;
+    font-size: 30px;
+    
+}
+
+.section1 h1{
+    margin-top: 0px;
+    margin-bottom: 10px;
+    font-size: 50px;
+    
+}
+
+.section1 p{
+    font-size: 30px;
+    margin-top: 0px;
+    padding-top: 0px;
+}
+
+
+.btn-group{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.btn-group button{
+    background-color: royalblue;
+    color: white;
+    font-size: 20px;
+    border: none;
+    border-radius: 30px;
+    padding: 10px 20px;
+    cursor: pointer;
+    
+}
+
+
+/* Learn More (active) */
+.btn-1 button {
+    background: royalblue;
+    border: none;
+    color: white;
+}
+
+.btn-1 button:hover {
+    background: #274bdb; /* darker on hover */
+}
+
+/* Buy (transparent with border) */
+.btn-2 button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    background: transparent;
+    border: 1px solid royalblue;
+    color: royalblue;
+}
+
+.btn-2 button:hover {
+    background: royalblue;
+    color: white;
+}
+
+
+
+#img-1 img{
+    /* display: flex;
+    justify-content: center;
+    align-items: center; */
+    text-align: center;
+   width: 80%;
+   /* margin-top: 24px ; */
+   height: auto;
+    padding-top: 52.5px;
+  
+}
+
+
+
+
+
+
+/* section2 */
+
+.section2{
+    height: 80vh;
+    background-color: rgb(243, 243, 243);
+    text-align: center;
+    margin: 0px;
+    /* box-sizing: border-box; */
+    border-radius: 2px;
+    padding: 100px 59px;
+    margin-bottom: 15px;
+    
+    color: rgb(0, 0, 0);
+    font-size: 30px;
+    
+}
+
+.section2 h1{
+    margin-top: 0px;
+    margin-bottom: 5px;
+    font-size: 50px;
+
+    
+}
+
+.section2 p{
+    margin-bottom: 4px;
+    font-size: 26px;
+    margin-top: 0px;
+    padding-top: 0px;
+}
+
+
+.btn-group1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+     margin-top: 30px;
+    gap: 20px;
+}
+
+.btn-group1 button{
+    background-color: royalblue;
+    color: white;
+    font-size: 20px;
+    border: none;
+    border-radius: 30px;
+    padding: 10px 20px;
+    cursor: pointer;
+    
+}
+
+
+/* Learn More (active) */
+.btn-3 button {
+    background: royalblue;
+    border: none;
+    color: white;
+}
+
+.btn-3 button:hover {
+    background: #274bdb; /* darker on hover */
+}
+
+/* Buy (transparent with border) */
+.btn-4 button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    background: transparent;
+    border: 1px solid royalblue;
+    color: royalblue;
+}
+
+.btn-4 button:hover {
+    background: royalblue;
+    color: white;
+}
+
+
+
+#img-2 img{
+    display: block;
+    /* justify-content:flex-end;
+    align-items:end; */
+    /* position: relative; */
+    top: 0px;
+    /* margin-right: -100px; */
+   width: 105%;
+   height: auto;
+   padding: 0px;
+   margin: 0px;
+   /* padding-right: 40px; */
+   
+}
+
+
+
+
+
+
+
+
+/* section2 */
+
+.section3{
+    height: 80vh;
+    background-color: rgb(243, 243, 243);
+    text-align: center;
+    margin: 0px;
+    box-sizing: border-box;
+    box-sizing: content-box;
+    border-radius: 2px;
+    padding: 100px 20px;
+    margin-bottom: 10px;
+    color: rgb(0, 0, 0);
+    font-size: 30px;
+    
+}
+
+.section3 h1{
+    margin-top: 0px;
+    margin-bottom: 5px;
+    font-size: 50px;
+
+    
+}
+
+.section3 p{
+    margin-bottom: 4px;
+    font-size: 26px;
+    margin-top: 0px;
+    padding-top: 0px;
+}
+
+
+.btn-group2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+     margin-top: 30px;
+    gap: 20px;
+}
+
+.btn-group2 button{
+    background-color: royalblue;
+    color: white;
+    font-size: 20px;
+    border: none;
+    border-radius: 30px;
+    padding: 10px 20px;
+    cursor: pointer;
+    
+}
+
+
+/* Learn More (active) */
+.btn-5 button {
+    background: royalblue;
+    border: none;
+    color: white;
+}
+
+.btn-5 button:hover {
+    background: #274bdb; /* darker on hover */
+}
+
+/* Buy (transparent with border) */
+.btn-6 button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    background: transparent;
+    border: 1px solid royalblue;
+    color: royalblue;
+}
+
+.btn-6 button:hover {
+    background: royalblue;
+    color: white;
+}
+
+
+
+#img-3 img{
+    display: block;
+    /* justify-content:flex-end;
+    align-items:end; */
+    /* position: relative; */
+    /* top: 0px; */
+    /* margin-right: -100px; */
+   width: 100%;
+   height: auto;
+   padding: 0px;
+   margin: 0px;
+   margin-top: 53px;
+   /* padding-right: 40px; */
+   
+}
+
+
+
+/* Section 4 two column and 3 rows */
+
+.section4{
+    height: 100vh;
+    background-color: rgb(243, 243, 243);
+    display: grid;
+    column-gap: 10px;
+    row-gap: 10px;
+    /* grid-template-columns: 50% 50%;
+    grid-template-rows: auto auto auto; */
+}
+
+
+
+.section4 h1{
+    margin-top: 0px;
+    margin-bottom: 5px;
+    font-size: 50px;
+
+    
+}
+
+.section4 p{
+    margin-bottom: 4px;
+    font-size: 26px;
+    margin-top: 0px;
+    padding-top: 0px;
+}
+
+
+.abc-btn1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+     margin-top: 30px;
+    gap: 20px;
+}
+
+.abc-btn1 button{
+    background-color: royalblue;
+    color: white;
+    font-size: 20px;
+    border: none;
+    border-radius: 30px;
+    padding: 10px 20px;
+    cursor: pointer;
+    
+}
+
+
+/* Learn More (active) */
+.btn-active1 button {
+    background: royalblue;
+    border: none;
+    color: white;
+}
+
+.btn-active1 button:hover {
+    background: #274bdb; /* darker on hover */
+}
+
+/* Buy (transparent with border) */
+.btn-outline1 button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    background: transparent;
+    border: 1px solid royalblue;
+    color: royalblue;
+}
+
+.btn-outline1 button:hover {
+    background: royalblue;
+    color: white;
+}
+
+
+
+#image img{
+    display: block;
+    /* justify-content:flex-end;
+    align-items:end; */
+    /* position: relative; */
+    /* top: 0px; */
+    /* margin-right: -100px; */
+   width: 100%;
+   height: auto;
+   padding: 0px;
+   margin: 0px;
+   margin-top: 53px;
+   /* padding-right: 40px; */
+   
+}
+
+
+
+
+/* Cards Section */
+.products-grid {
+  display: grid;
+
+  grid-template-columns: 1fr 1fr ; /* 2 columns */
+  gap: 15px; /* cards ke beech ka gap */
+  margin: 10px;
+}
+
+.product-card {
+
+  background: rgb(243, 243, 243);
+
+  text-align: center;
+  padding: 0px;
+
+  /* border-radius: 10px; */
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.094);
+}
+
+.product-card h2 {
+  margin-top: 40px;        /* top se thoda gap */
+  margin-bottom: 0px;     /* neeche thoda gap */
+  font-size: 33px;
+        /* sirf horizontally center */
+}
+
+.product-card p {
+  margin-top: 0;
+  margin-bottom: 20px;     /* gap between p and next element */
+  font-size: 22px;
+  text-align: center;
+  color: #333;
+}
+
+
+
+/* Buttons */
+.btnn-group {
+  margin-bottom: 15px;
+}
+
+.btnn-active {
+  background: royalblue;
+  color: white;
+  border: none;
+  border-radius: 30px;
+  padding: 8px 18px;
+  margin-right: 8px;
+  cursor: pointer;
+}
+.btnn-active:hover {
+  background: #274bdb;
+}
+
+
+.btnn-outline {
+    /* display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px; */
+
+
+ background-color: #fff;      /* White background */
+    border: 1px solid royalblue;  /* Blue border */
+    color: royalblue;             /* Blue text */
+    padding: 8px 18px;
+    border-radius: 30px;
+    cursor: pointer;
+}
+
+.btnn-outline:hover {
+    background-color: royalblue;  /* Blue background */
+    color: white;           /* White text */
+    border: 1px solid royalblue; /* Keep border blue */
+}
+
+
+.card-image {
+  text-align: center;     
+  margin-top: 20px;        
+}
+
+.card-image img {
+   display: block;            
+   margin: 0px;         
+   width: 100%;                
+}
+
+
+
+
+
+
+/* section footer */
+.apple-footer{
+   
+    text-align: left;
+    background: rgb(243, 243, 243);
+    
+}
+
+.footer-text1 p{
+    font-size: 14px;
+display: flex;
+    justify-content: left;
+    align-items:first baseline;
+    
+    color: #7b7b7b;
+    margin-left: 150px;
+    margin-right: 200px;
+    padding: 5px;
+    padding-top: 15px;
+}
+
+
+
+
+
+/* footer k links means column mn joo footer dia hua hai  */
+.footer-links {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 20px;
+  margin: 40px ;
+}
+
+.footer-column h4 {
+  font-size: 14px;
+  margin-bottom: 10px;
+  color: #313131;
+}
+
+.footer-column ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-column ul li {
+  font-size: 12px;
+  color: #666;
+  margin-bottom: 6px;
+  cursor: pointer;
+}
+
+.footer-column ul li:hover {
+  text-decoration: underline;
+}
+
+
+/*  foooter bottom means end ki css */
+
+.footer-bottom {
+  border-top: 1px solid #ccc;
+  padding-top: 10px;
+  font-size: 12px;
+  color: #666;
+  text-align: center;
+}
+
+.footer-bottom a {
+  color: #0066cc;
+  text-decoration: none;
+}
+
+.footer-bottom a:hover {
+  text-decoration: underline;
+}
+
+
+
+
+
+
+
